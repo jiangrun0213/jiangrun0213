@@ -25,7 +25,7 @@
 ## 收藏的开源项目（Fork）
 
 - [clawpanel](https://github.com/jiangrun0213/clawpanel) · OpenClaw 管理面板。
-- [build-openwrt](https://github.com/jiangrun0213/build-openwrt) · 通过 GitHub Actions 编译 OpenWrt 固件。
+- [build-openwrt](https://github.com/jiangrun0213/build-openwrt) · OpenWrt 固件云编译示例（已归档，只读）。
 - [MoonTV](https://github.com/jiangrun0213/MoonTV) · 跨平台影视聚合播放器。
 
 [浏览全部公开仓库](https://github.com/jiangrun0213?tab=repositories)
